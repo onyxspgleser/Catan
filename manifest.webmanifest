@@ -1,0 +1,11 @@
+{
+  "name": "Catan",
+  "short_name": "Catan",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#123a5c",
+  "theme_color": "#123a5c",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
